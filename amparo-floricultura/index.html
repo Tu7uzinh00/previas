@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head>
+<meta name="robots" content="noindex, nofollow"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Amparo Floricultura</title>
+<style>
+:root { --fundo:#fbf7f8; --sup:#ffffff; --borda:#f0e1e5; --pri:#be185d; --sobre:#ffffff; --txt:#2a1720; --suave:#7c6570; }
+* { box-sizing:border-box; margin:0; padding:0; }
+html { scroll-behavior:smooth; }
+body { background:var(--fundo); color:var(--txt); font:16px/1.55 "Segoe UI", system-ui, sans-serif; -webkit-font-smoothing:antialiased; }
+h1, h2, h3, .marca { font-family:Bahnschrift, "Segoe UI", sans-serif; letter-spacing:-.01em; }
+.ic { width:22px; height:22px; flex:none; } .ic.grande { width:26px; height:26px; } .ic.mini { width:14px; height:14px; }
+.status { display:none; }
+body.cap .status { display:flex; position:fixed; top:0; left:0; right:0; height:44px; z-index:30; justify-content:space-between; align-items:center; padding:0 30px 0 34px; font:600 15px "Segoe UI"; color:#fff; background:rgba(0,0,0,.0); }
+body.cap .status i { display:inline-block; width:22px; height:11px; border:1.5px solid currentColor; border-radius:3px; position:relative; }
+body.cap .status i::after { content:""; position:absolute; inset:1.5px 4px 1.5px 1.5px; background:currentColor; border-radius:1px; }
+body.cap { padding-top:0; } body.cap nav { top:0; padding-top:50px; }
+nav { position:sticky; top:0; z-index:20; display:flex; align-items:center; gap:10px; padding:14px 20px; background:color-mix(in srgb, var(--fundo) 82%, transparent); backdrop-filter:blur(14px); border-bottom:1px solid color-mix(in srgb, var(--borda) 70%, transparent); }
+.logo { width:38px; height:38px; border-radius:11px; background:var(--pri); color:var(--sobre); display:grid; place-items:center; font:700 15px Bahnschrift, sans-serif; }
+.marca { font-weight:700; font-size:17px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; max-width:230px; }
+nav .menu { margin-left:auto; width:40px; height:40px; border-radius:12px; display:grid; place-items:center; border:1px solid color-mix(in srgb, currentColor 18%, transparent); }
+.hero { position:relative; min-height:540px; padding:90px 22px 40px; display:flex; flex-direction:column; justify-content:flex-end; overflow:hidden; color:#fff; }
+.hero .bg { position:absolute; inset:0; z-index:-2; background-size:cover; background-position:center; }
+.hero .veu { position:absolute; inset:0; z-index:-1; }
+.hero.foto .veu { background:linear-gradient(180deg, rgba(0,0,0,.45) 0%, rgba(0,0,0,.55) 25%, rgba(0,0,0,.82) 55%, rgba(0,0,0,.9) 80%, var(--fundo) 100%); }
+.hero.foto h1, .hero.foto p, .hero.foto .cat { text-shadow:0 2px 14px rgba(0,0,0,.6); }
+.hero.sem-foto .veu { background:radial-gradient(120% 60% at 100% 0%, color-mix(in srgb, var(--pri) 38%, transparent), transparent 60%), radial-gradient(90% 50% at 0% 40%, color-mix(in srgb, var(--pri) 18%, transparent), transparent 70%), var(--fundo); }
+.hero.sem-foto .simbolo { position:absolute; right:-40px; top:110px; color:var(--pri); opacity:.14; }
+.hero.sem-foto .simbolo svg { width:260px; height:260px; stroke-width:1.2; }
+.selo { display:inline-flex; align-items:center; gap:8px; align-self:flex-start; padding:7px 13px 7px 10px; border-radius:99px; font-size:13.5px; font-weight:600; background:color-mix(in srgb, #000 38%, transparent); border:1px solid color-mix(in srgb, currentColor 22%, transparent); backdrop-filter:blur(8px); }
+.selo .estrela { width:15px; height:15px; color:#fbbf24; fill:#fbbf24; stroke:#fbbf24; }
+.hero .cat { margin-top:18px; font-size:13px; font-weight:700; letter-spacing:.14em; text-transform:uppercase; color:var(--pri); }
+.hero.foto .cat { color:#fff; opacity:.85; }
+.hero h1 { font-size:44px; line-height:1.04; margin-top:8px; font-weight:700; }
+.hero p.sub { margin-top:14px; font-size:17px; opacity:.88; max-width:330px; }
+.hero p.frase { margin-top:6px; font:600 19px Bahnschrift, sans-serif; color:var(--pri); }
+.botoes { display:flex; flex-direction:column; gap:10px; margin-top:26px; }
+.btn { display:flex; align-items:center; justify-content:center; gap:9px; height:54px; border-radius:16px; font-weight:700; font-size:16px; text-decoration:none; }
+.btn.pri { background:var(--pri); color:var(--sobre); box-shadow:0 10px 30px -8px color-mix(in srgb, var(--pri) 70%, transparent); }
+.btn.sec { border:1.5px solid color-mix(in srgb, currentColor 30%, transparent); color:inherit; }
+.numeros { display:grid; grid-template-columns:repeat(3,1fr); margin:0 16px; border-radius:20px; background:var(--sup); border:1px solid var(--borda); position:relative; top:-6px; }
+.numeros div { padding:16px 6px; text-align:center; } .numeros div + div { border-left:1px solid var(--borda); }
+.numeros b { display:block; font:700 22px Bahnschrift, sans-serif; color:var(--txt); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; } .numeros b.menor { font-size:22px; line-height:29px; } .numeros span { font-size:12px; color:var(--suave); }
+section { padding:52px 20px 8px; }
+.rot { font-size:12.5px; font-weight:700; letter-spacing:.16em; text-transform:uppercase; color:var(--pri); }
+section h2 { font-size:30px; line-height:1.1; margin:8px 0 22px; }
+.grade2 { display:grid; grid-template-columns:1fr 1fr; gap:12px; }
+.card { background:var(--sup); border:1px solid var(--borda); border-radius:20px; padding:18px; }
+.serv .ic { color:var(--pri); padding:9px; width:46px; height:46px; border-radius:14px; background:color-mix(in srgb, var(--pri) 13%, transparent); }
+.serv h3 { font-size:17px; margin:14px 0 4px; } .serv p { font-size:13.5px; color:var(--suave); line-height:1.45; }
+.galeria { display:grid; grid-template-columns:1fr 1fr; gap:8px; } .galeria img { width:100%; height:150px; object-fit:cover; border-radius:16px; display:block; background:var(--sup); }
+.galeria img:first-child { grid-column:span 2; height:210px; }
+.sobre p { color:var(--suave); font-size:16px; }
+ul.difs { list-style:none; display:grid; gap:12px; margin-top:22px; }
+ul.difs li { display:flex; gap:14px; align-items:flex-start; } ul.difs .ic { color:var(--pri); margin-top:2px; }
+ul.difs b { display:block; font-size:16px; } ul.difs span { color:var(--suave); font-size:14px; }
+.chips { display:flex; flex-wrap:wrap; gap:8px; margin-top:20px; }
+.chip { display:inline-flex; align-items:center; gap:6px; font-size:13px; padding:6px 11px; border-radius:99px; background:var(--sup); border:1px solid var(--borda); } .chip .ic { color:var(--pri); }
+.aval { text-align:center; padding:28px 20px; }
+.aval .grande { font:700 64px/1 Bahnschrift, sans-serif; }
+.aval .estrelas { display:flex; justify-content:center; gap:4px; margin:10px 0 8px; }
+.estrela { width:24px; height:24px; color:var(--borda); fill:var(--borda); stroke:var(--borda); } .estrela.cheia { color:#fbbf24; fill:#fbbf24; stroke:#fbbf24; }
+.aval p { color:var(--suave); }
+table.horas { width:100%; border-collapse:collapse; font-size:15px; }
+table.horas td { padding:11px 0; border-bottom:1px solid var(--borda); } table.horas td:last-child { text-align:right; color:var(--suave); }
+.mapa { height:190px; border-radius:20px; position:relative; overflow:hidden; border:1px solid var(--borda);
+  background: linear-gradient(90deg, transparent 47%, color-mix(in srgb, var(--suave) 25%, transparent) 47% 53%, transparent 53%),
+    linear-gradient(20deg, transparent 60%, color-mix(in srgb, var(--suave) 22%, transparent) 60% 64%, transparent 64%),
+    linear-gradient(0deg, transparent 30%, color-mix(in srgb, var(--suave) 18%, transparent) 30% 34%, transparent 34%),
+    repeating-linear-gradient(0deg, color-mix(in srgb, var(--borda) 60%, transparent) 0 1px, transparent 1px 28px),
+    repeating-linear-gradient(90deg, color-mix(in srgb, var(--borda) 60%, transparent) 0 1px, transparent 1px 28px), var(--sup); }
+.mapa .pino { position:absolute; left:50%; top:46%; transform:translate(-50%,-100%); color:var(--pri); }
+.mapa .pino svg { width:46px; height:46px; fill:var(--pri); stroke:var(--sobre); stroke-width:1.5; filter:drop-shadow(0 6px 10px rgba(0,0,0,.3)); }
+.contato p { display:flex; gap:10px; align-items:flex-start; margin-top:14px; color:var(--suave); } .contato .ic { color:var(--pri); margin-top:2px; }
+.final { margin:52px 16px 0; padding:30px 22px; border-radius:26px; background:var(--pri); color:var(--sobre); text-align:center; }
+.final h2 { font-size:28px; margin:0 0 8px; } .final p { opacity:.85; }
+.final .btn { background:var(--sobre); color:var(--pri); margin-top:20px; }
+footer { padding:34px 20px 110px; text-align:center; color:var(--suave); font-size:13px; }
+.zap { position:fixed; right:18px; bottom:22px; width:60px; height:60px; border-radius:50%; background:#25d366; color:#fff; display:grid; place-items:center; box-shadow:0 10px 26px -6px rgba(0,0,0,.45); z-index:25; }
+.zap .ic { width:30px; height:30px; }
+body.cap .zap { display:none; }
+</style></head>
+<body>
+<div class="status"><span>9:41</span><span><i></i></span></div>
+<nav><div class="logo">AF</div><div class="marca">Amparo Floricultura</div><div class="menu"><svg
+  class="ic" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M4 5h16" />
+  <path d="M4 12h16" />
+  <path d="M4 19h16" />
+</svg></div></nav>
+
+<header class="hero foto">
+  <div class="bg" style="background-image:url(https://lh3.googleusercontent.com/grass-cs/AL4_8WirviXHke_DxDIMEJVMps8LCFlrIbXEjUxAJ92USBj6kXNDOEHaB6CLKdq6pnKNuuGTSJnrRRta5PuhBSZ88qjTTBAixckgiJEGdch-J-n1J2H_i0dJQjCTX6P-dvimoIp68BxGQw=w1200-h900-k-no)"></div>
+  <div class="veu"></div>
+  <span class="selo"><svg
+  class="estrela" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" />
+</svg> 4,9 · 7 avaliações no Google</span>
+  <div class="cat">Floricultura · São José</div>
+  <h1>Amparo Floricultura</h1>
+  <p class="frase">Flores para cada momento</p>
+  <p class="sub">Buquês, arranjos e cestas com entrega em São José, Carpina.</p>
+  <div class="botoes">
+    <a class="btn pri" href="https://wa.me/5581991003578"><svg
+  class="ic" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719" />
+</svg> Encomendar pelo WhatsApp</a>
+    <a class="btn sec" href="https://www.google.com/maps/place/Amparo+Floricultura/data=!4m7!3m6!1s0x7aba04c5264ac8d:0x48be985792352ac0!8m2!3d-7.8435035!4d-35.255362!16s%2Fg%2F11cm02s326!19sChIJjaxkUkygqwcRwCo1kleYvkg?authuser=0&amp;hl=pt-BR&amp;g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&amp;rclk=1"><svg
+  class="ic" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <polygon points="3 11 22 2 13 21 11 13 3 11" />
+</svg> Como chegar</a>
+  </div>
+</header>
+
+<div class="numeros">
+  <div><b>4,9</b><span>nota no Google</span></div>
+  <div><b>7</b><span>avaliações</span></div>
+  <div><b class="menor">São José</b><span>bairro</span></div>
+</div>
+
+<section id="servicos">
+  <div class="rot">Serviços</div>
+  <h2>O que fazemos por você</h2>
+  <div class="grade2">
+      <div class="card serv"><svg
+  class="ic grande" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 5a3 3 0 1 1 3 3m-3-3a3 3 0 1 0-3 3m3-3v1M9 8a3 3 0 1 0 3 3M9 8h1m5 0a3 3 0 1 1-3 3m3-3h-1m-2 3v-1" />
+  <circle cx="12" cy="8" r="2" />
+  <path d="M12 10v12" />
+  <path d="M12 22c4.2 0 7-1.667 7-5-4.2 0-7 1.667-7 5Z" />
+  <path d="M12 22c-4.2 0-7-1.667-7-5 4.2 0 7 1.667 7 5Z" />
+</svg><h3>Buquês</h3><p>Montados na hora, do seu jeito.</p></div>
+      <div class="card serv"><svg
+  class="ic grande" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z" />
+  <path d="M20 2v4" />
+  <path d="M22 4h-4" />
+  <circle cx="4" cy="20" r="2" />
+</svg><h3>Arranjos</h3><p>Para casa, escritório e eventos.</p></div>
+      <div class="card serv"><svg
+  class="ic grande" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 7v14" />
+  <path d="M20 11v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-8" />
+  <path d="M7.5 7a1 1 0 0 1 0-5A4.8 8 0 0 1 12 7a4.8 8 0 0 1 4.5-5 1 1 0 0 1 0 5" />
+  <rect x="3" y="7" width="18" height="4" rx="1" />
+</svg><h3>Cestas</h3><p>Café da manhã e presentes.</p></div>
+      <div class="card serv"><svg
+  class="ic grande" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2" />
+  <path d="M15 18H9" />
+  <path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.624l-3.48-4.35A1 1 0 0 0 17.52 8H14" />
+  <circle cx="17" cy="18" r="2" />
+  <circle cx="7" cy="18" r="2" />
+</svg><h3>Entrega</h3><p>Sua surpresa no endereço certo.</p></div></div>
+</section>
+
+
+
+<section class="sobre" id="sobre">
+  <div class="rot">Sobre</div>
+  <h2>Por que escolher a Amparo Floricultura</h2>
+  <p>A Amparo Floricultura atende em São José, Carpina com dedicação e cuidado em cada detalhe. A nota 4,9 no Google, com 7 avaliações, mostra a confiança de quem já conhece o trabalho.</p>
+  <ul class="difs">
+      <li><svg
+  class="ic" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5" />
+</svg><div><b>Flores frescas</b><span>Qualidade em cada pétala.</span></div></li>
+      <li><svg
+  class="ic" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m18 13-.654-4.736a4 4 0 00-2.756-3.266l-9.163-2.9a2 2 0 00-2.017.493l-.82.819a2 2 0 00-.492 2.017l2.9 9.163a4 4 0 003.266 2.756L13 18" />
+  <path d="M18.648 12.352a1.205 1.205 0 011.704 0l1.296 1.296a1.205 1.205 0 010 1.704l-6.296 6.296a1.205 1.205 0 01-1.704 0l-1.296-1.296a1.205 1.205 0 010-1.704z" />
+  <path d="m3 3 6.586 6.586" />
+  <circle cx="11" cy="11" r="2" />
+</svg><div><b>Personalização</b><span>Cartão e montagem do seu jeito.</span></div></li>
+      <li><svg
+  class="ic" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719" />
+</svg><div><b>Pedido fácil</b><span>Encomende pelo WhatsApp.</span></div></li></ul>
+  
+</section>
+
+<section>
+  <div class="card aval">
+    <div class="rot">Avaliações</div>
+    <div class="grande" style="margin-top:12px">4,9</div>
+    <div class="estrelas"><svg
+  class="estrela cheia" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" />
+</svg><svg
+  class="estrela cheia" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" />
+</svg><svg
+  class="estrela cheia" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" />
+</svg><svg
+  class="estrela cheia" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" />
+</svg><svg
+  class="estrela cheia" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" />
+</svg></div>
+    <p>7 clientes avaliaram no Google</p>
+  </div>
+</section>
+
+<section id="horarios"><div class="rot">Horários</div><h2>Quando atendemos</h2><table class="horas"><tr><td>Segunda</td><td>08:00 – 17:00</td></tr><tr><td>Terça</td><td>08:00 – 17:00</td></tr><tr><td>Quarta</td><td>08:00 – 17:00</td></tr><tr><td>Quinta</td><td>08:00 – 17:00</td></tr><tr><td>Sexta</td><td>08:00 – 17:00</td></tr><tr><td>Sábado</td><td>08:00 – 17:00</td></tr><tr><td>Domingo</td><td>Fechado</td></tr></table></section>
+
+<section class="contato" id="contato">
+  <div class="rot">Onde estamos</div>
+  <h2>Venha nos visitar</h2>
+  <div class="mapa"><div class="pino"><svg
+  class="ic" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" />
+  <circle cx="12" cy="10" r="3" />
+</svg></div></div>
+  <p><svg
+  class="ic" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" />
+  <circle cx="12" cy="10" r="3" />
+</svg><span>Amparo Floricultura - R. Bernardo Viêira de Melo, 165 - São José, Carpina - PE, 55815-072</span></p>
+  <p><svg
+  class="ic" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384" />
+</svg><span>(81) 99100-3578</span></p>
+</section>
+
+<div class="final">
+  <h2>Encomendar pelo WhatsApp</h2>
+  <p>Fale com a Amparo Floricultura pelo WhatsApp.</p>
+  <a class="btn" href="https://wa.me/5581991003578"><svg
+  class="ic" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719" />
+</svg> Chamar no WhatsApp</a>
+</div>
+
+<footer>© Amparo Floricultura · Carpina</footer>
+<a class="zap" href="https://wa.me/5581991003578" aria-label="WhatsApp"><svg
+  class="ic" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719" />
+</svg></a>
+<script>if (location.hash === "#cap") document.body.classList.add("cap");</script>
+</body></html>
