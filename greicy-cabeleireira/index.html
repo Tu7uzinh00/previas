@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head>
+<meta name="robots" content="noindex, nofollow"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Greicy Cabeleireira</title>
+<style>
+:root { --fundo:#fdf8f6; --sup:#ffffff; --borda:#f1e4e0; --pri:#b4466a; --sobre:#ffffff; --txt:#2b1d22; --suave:#7d6870; }
+* { box-sizing:border-box; margin:0; padding:0; }
+html { scroll-behavior:smooth; }
+body { background:var(--fundo); color:var(--txt); font:16px/1.55 "Segoe UI", system-ui, sans-serif; -webkit-font-smoothing:antialiased; }
+h1, h2, h3, .marca { font-family:Bahnschrift, "Segoe UI", sans-serif; letter-spacing:-.01em; }
+.ic { width:22px; height:22px; flex:none; } .ic.grande { width:26px; height:26px; } .ic.mini { width:14px; height:14px; }
+.status { display:none; }
+body.cap .status { display:flex; position:fixed; top:0; left:0; right:0; height:44px; z-index:30; justify-content:space-between; align-items:center; padding:0 30px 0 34px; font:600 15px "Segoe UI"; color:#fff; background:rgba(0,0,0,.0); }
+body.cap .status i { display:inline-block; width:22px; height:11px; border:1.5px solid currentColor; border-radius:3px; position:relative; }
+body.cap .status i::after { content:""; position:absolute; inset:1.5px 4px 1.5px 1.5px; background:currentColor; border-radius:1px; }
+body.cap { padding-top:0; } body.cap nav { top:0; padding-top:50px; }
+nav { position:sticky; top:0; z-index:20; display:flex; align-items:center; gap:10px; padding:14px 20px; background:color-mix(in srgb, var(--fundo) 82%, transparent); backdrop-filter:blur(14px); border-bottom:1px solid color-mix(in srgb, var(--borda) 70%, transparent); }
+.logo { width:38px; height:38px; border-radius:11px; background:var(--pri); color:var(--sobre); display:grid; place-items:center; font:700 15px Bahnschrift, sans-serif; }
+.marca { font-weight:700; font-size:17px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; max-width:230px; }
+nav .menu { margin-left:auto; width:40px; height:40px; border-radius:12px; display:grid; place-items:center; border:1px solid color-mix(in srgb, currentColor 18%, transparent); }
+.hero { position:relative; min-height:540px; padding:90px 22px 40px; display:flex; flex-direction:column; justify-content:flex-end; overflow:hidden; color:#fff; }
+.hero .bg { position:absolute; inset:0; z-index:-2; background-size:cover; background-position:center; }
+.hero .veu { position:absolute; inset:0; z-index:-1; }
+.hero.foto .veu { background:linear-gradient(180deg, rgba(0,0,0,.45) 0%, rgba(0,0,0,.55) 25%, rgba(0,0,0,.82) 55%, rgba(0,0,0,.9) 80%, var(--fundo) 100%); }
+.hero.foto h1, .hero.foto p, .hero.foto .cat { text-shadow:0 2px 14px rgba(0,0,0,.6); }
+.hero.sem-foto .veu { background:radial-gradient(120% 60% at 100% 0%, color-mix(in srgb, var(--pri) 38%, transparent), transparent 60%), radial-gradient(90% 50% at 0% 40%, color-mix(in srgb, var(--pri) 18%, transparent), transparent 70%), var(--fundo); }
+.hero.sem-foto .simbolo { position:absolute; right:-40px; top:110px; color:var(--pri); opacity:.14; }
+.hero.sem-foto .simbolo svg { width:260px; height:260px; stroke-width:1.2; }
+.selo { display:inline-flex; align-items:center; gap:8px; align-self:flex-start; padding:7px 13px 7px 10px; border-radius:99px; font-size:13.5px; font-weight:600; background:color-mix(in srgb, #000 38%, transparent); border:1px solid color-mix(in srgb, currentColor 22%, transparent); backdrop-filter:blur(8px); }
+.selo .estrela { width:15px; height:15px; color:#fbbf24; fill:#fbbf24; stroke:#fbbf24; }
+.hero .cat { margin-top:18px; font-size:13px; font-weight:700; letter-spacing:.14em; text-transform:uppercase; color:var(--pri); }
+.hero.foto .cat { color:#fff; opacity:.85; }
+.hero h1 { font-size:44px; line-height:1.04; margin-top:8px; font-weight:700; }
+.hero p.sub { margin-top:14px; font-size:17px; opacity:.88; max-width:330px; }
+.hero p.frase { margin-top:6px; font:600 19px Bahnschrift, sans-serif; color:var(--pri); }
+.botoes { display:flex; flex-direction:column; gap:10px; margin-top:26px; }
+.btn { display:flex; align-items:center; justify-content:center; gap:9px; height:54px; border-radius:16px; font-weight:700; font-size:16px; text-decoration:none; }
+.btn.pri { background:var(--pri); color:var(--sobre); box-shadow:0 10px 30px -8px color-mix(in srgb, var(--pri) 70%, transparent); }
+.btn.sec { border:1.5px solid color-mix(in srgb, currentColor 30%, transparent); color:inherit; }
+.numeros { display:grid; grid-template-columns:repeat(3,1fr); margin:0 16px; border-radius:20px; background:var(--sup); border:1px solid var(--borda); position:relative; top:-6px; }
+.numeros div { padding:16px 6px; text-align:center; } .numeros div + div { border-left:1px solid var(--borda); }
+.numeros b { display:block; font:700 22px Bahnschrift, sans-serif; color:var(--txt); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; } .numeros b.menor { font-size:22px; line-height:29px; } .numeros span { font-size:12px; color:var(--suave); }
+section { padding:52px 20px 8px; }
+.rot { font-size:12.5px; font-weight:700; letter-spacing:.16em; text-transform:uppercase; color:var(--pri); }
+section h2 { font-size:30px; line-height:1.1; margin:8px 0 22px; }
+.grade2 { display:grid; grid-template-columns:1fr 1fr; gap:12px; }
+.card { background:var(--sup); border:1px solid var(--borda); border-radius:20px; padding:18px; }
+.serv .ic { color:var(--pri); padding:9px; width:46px; height:46px; border-radius:14px; background:color-mix(in srgb, var(--pri) 13%, transparent); }
+.serv h3 { font-size:17px; margin:14px 0 4px; } .serv p { font-size:13.5px; color:var(--suave); line-height:1.45; }
+.galeria { display:grid; grid-template-columns:1fr 1fr; gap:8px; } .galeria img { width:100%; height:150px; object-fit:cover; border-radius:16px; display:block; background:var(--sup); }
+.galeria img:first-child { grid-column:span 2; height:210px; }
+.sobre p { color:var(--suave); font-size:16px; }
+ul.difs { list-style:none; display:grid; gap:12px; margin-top:22px; }
+ul.difs li { display:flex; gap:14px; align-items:flex-start; } ul.difs .ic { color:var(--pri); margin-top:2px; }
+ul.difs b { display:block; font-size:16px; } ul.difs span { color:var(--suave); font-size:14px; }
+.chips { display:flex; flex-wrap:wrap; gap:8px; margin-top:20px; }
+.chip { display:inline-flex; align-items:center; gap:6px; font-size:13px; padding:6px 11px; border-radius:99px; background:var(--sup); border:1px solid var(--borda); } .chip .ic { color:var(--pri); }
+.aval { text-align:center; padding:28px 20px; }
+.aval .grande { font:700 64px/1 Bahnschrift, sans-serif; }
+.aval .estrelas { display:flex; justify-content:center; gap:4px; margin:10px 0 8px; }
+.estrela { width:24px; height:24px; color:var(--borda); fill:var(--borda); stroke:var(--borda); } .estrela.cheia { color:#fbbf24; fill:#fbbf24; stroke:#fbbf24; }
+.aval p { color:var(--suave); }
+table.horas { width:100%; border-collapse:collapse; font-size:15px; }
+table.horas td { padding:11px 0; border-bottom:1px solid var(--borda); } table.horas td:last-child { text-align:right; color:var(--suave); }
+.mapa { height:190px; border-radius:20px; position:relative; overflow:hidden; border:1px solid var(--borda);
+  background: linear-gradient(90deg, transparent 47%, color-mix(in srgb, var(--suave) 25%, transparent) 47% 53%, transparent 53%),
+    linear-gradient(20deg, transparent 60%, color-mix(in srgb, var(--suave) 22%, transparent) 60% 64%, transparent 64%),
+    linear-gradient(0deg, transparent 30%, color-mix(in srgb, var(--suave) 18%, transparent) 30% 34%, transparent 34%),
+    repeating-linear-gradient(0deg, color-mix(in srgb, var(--borda) 60%, transparent) 0 1px, transparent 1px 28px),
+    repeating-linear-gradient(90deg, color-mix(in srgb, var(--borda) 60%, transparent) 0 1px, transparent 1px 28px), var(--sup); }
+.mapa .pino { position:absolute; left:50%; top:46%; transform:translate(-50%,-100%); color:var(--pri); }
+.mapa .pino svg { width:46px; height:46px; fill:var(--pri); stroke:var(--sobre); stroke-width:1.5; filter:drop-shadow(0 6px 10px rgba(0,0,0,.3)); }
+.contato p { display:flex; gap:10px; align-items:flex-start; margin-top:14px; color:var(--suave); } .contato .ic { color:var(--pri); margin-top:2px; }
+.final { margin:52px 16px 0; padding:30px 22px; border-radius:26px; background:var(--pri); color:var(--sobre); text-align:center; }
+.final h2 { font-size:28px; margin:0 0 8px; } .final p { opacity:.85; }
+.final .btn { background:var(--sobre); color:var(--pri); margin-top:20px; }
+footer { padding:34px 20px 110px; text-align:center; color:var(--suave); font-size:13px; }
+.zap { position:fixed; right:18px; bottom:22px; width:60px; height:60px; border-radius:50%; background:#25d366; color:#fff; display:grid; place-items:center; box-shadow:0 10px 26px -6px rgba(0,0,0,.45); z-index:25; }
+.zap .ic { width:30px; height:30px; }
+body.cap .zap { display:none; }
+</style></head>
+<body>
+<div class="status"><span>9:41</span><span><i></i></span></div>
+<nav><div class="logo">GC</div><div class="marca">Greicy Cabeleireira</div><div class="menu"><svg
+  class="ic" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M4 5h16" />
+  <path d="M4 12h16" />
+  <path d="M4 19h16" />
+</svg></div></nav>
+
+<header class="hero foto">
+  <div class="bg" style="background-image:url(https://lh3.googleusercontent.com/grass-cs/AABkmLeZ8Ag_2LCWejQz3lZD7YGsopqnVi6jLkzsH8cZANnqcFK6IbDDrciQrO3eJaW8Axs7HkY2VdT0jc1CY615gi8yDGgKzudYyyT1nWp0CCQNhd6-Y-6_68YTKkUNt_bdxKHfAGI=w1200-h900-k-no)"></div>
+  <div class="veu"></div>
+  <span class="selo"><svg
+  class="estrela" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" />
+</svg> 4,8 · 27 avaliações no Google</span>
+  <div class="cat">Salão de Beleza · Candeias</div>
+  <h1>Greicy Cabeleireira</h1>
+  <p class="frase">Sua beleza em boas mãos</p>
+  <p class="sub">Cabelo, unhas e cuidados para você se sentir incrível em Candeias, Jaboatão dos Guararapes.</p>
+  <div class="botoes">
+    <a class="btn pri" href="https://wa.me/5581992897766"><svg
+  class="ic" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719" />
+</svg> Agendar horário</a>
+    <a class="btn sec" href="https://www.google.com/maps/place/Greicy+Cabeleireira/data=!4m7!3m6!1s0x7aae1c12aed837d:0x9cf89d537b1e0800!8m2!3d-8.19254!4d-34.9338638!16s%2Fg%2F1ptwrjfg3!19sChIJfYPtKsHhqgcRAAgee1Od-Jw?authuser=0&amp;hl=pt-BR&amp;g_ep=EgoyMDI2MTExOC4xIJJjKgBIAVAD&amp;rclk=1"><svg
+  class="ic" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <polygon points="3 11 22 2 13 21 11 13 3 11" />
+</svg> Como chegar</a>
+  </div>
+</header>
+
+<div class="numeros">
+  <div><b>4,8</b><span>nota no Google</span></div>
+  <div><b>27</b><span>avaliações</span></div>
+  <div><b class="menor">Candeias</b><span>bairro</span></div>
+</div>
+
+<section id="servicos">
+  <div class="rot">Serviços</div>
+  <h2>O que fazemos por você</h2>
+  <div class="grade2">
+      <div class="card serv"><svg
+  class="ic grande" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="6" cy="6" r="3" />
+  <path d="M8.12 8.12 12 12" />
+  <path d="M20 4 8.12 15.88" />
+  <circle cx="6" cy="18" r="3" />
+  <path d="M14.8 14.8 20 20" />
+</svg><h3>Cabelo</h3><p>Corte, escova, coloração e tratamentos.</p></div>
+      <div class="card serv"><svg
+  class="ic grande" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m11 10 3 3" />
+  <path d="M6.5 21A3.5 3.5 0 1 0 3 17.5a2.62 2.62 0 0 1-.708 1.792A1 1 0 0 0 3 21z" />
+  <path d="M9.969 17.031 21.378 5.624a1 1 0 0 0-3.002-3.002L6.967 14.031" />
+</svg><h3>Unhas</h3><p>Manicure e pedicure com capricho.</p></div>
+      <div class="card serv"><svg
+  class="ic grande" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 22a1 1 0 0 1 0-20 10 9 0 0 1 10 9 5 5 0 0 1-5 5h-2.25a1.75 1.75 0 0 0-1.4 2.8l.3.4a1.75 1.75 0 0 1-1.4 2.8z" />
+  <circle cx="13.5" cy="6.5" r=".5" fill="currentColor" />
+  <circle cx="17.5" cy="10.5" r=".5" fill="currentColor" />
+  <circle cx="6.5" cy="12.5" r=".5" fill="currentColor" />
+  <circle cx="8.5" cy="7.5" r=".5" fill="currentColor" />
+</svg><h3>Maquiagem</h3><p>Para o dia a dia ou ocasiões especiais.</p></div>
+      <div class="card serv"><svg
+  class="ic grande" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0" />
+  <circle cx="12" cy="12" r="3" />
+</svg><h3>Sobrancelhas</h3><p>Design que valoriza o seu olhar.</p></div></div>
+</section>
+
+
+
+<section class="sobre" id="sobre">
+  <div class="rot">Sobre</div>
+  <h2>Por que escolher a Greicy Cabeleireira</h2>
+  <p>A Greicy Cabeleireira atende em Candeias, Jaboatão dos Guararapes com dedicação e cuidado em cada detalhe. A nota 4,8 no Google, com 27 avaliações, mostra a confiança de quem já conhece o trabalho.</p>
+  <ul class="difs">
+      <li><svg
+  class="ic" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M8 2v3" />
+  <path d="M16 2v3" />
+  <rect x="3" y="3" width="18" height="18" rx="2" />
+  <path d="M3 9h18" />
+  <path d="m9 15 2 2 4-4" />
+</svg><div><b>Hora marcada</b><span>Agende pelo WhatsApp em poucos segundos.</span></div></li>
+      <li><svg
+  class="ic" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M10.5 3 8 9l4 13 4-13-2.5-6" />
+  <path d="M17 3a2 2 0 0 1 1.6.8l3 4a2 2 0 0 1 .013 2.382l-7.99 10.986a2 2 0 0 1-3.247 0l-7.99-10.986A2 2 0 0 1 2.4 7.8l2.998-3.997A2 2 0 0 1 7 3z" />
+  <path d="M2 9h20" />
+</svg><div><b>Produtos de qualidade</b><span>Cuidado de verdade com você.</span></div></li>
+      <li><svg
+  class="ic" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5" />
+</svg><div><b>Atendimento acolhedor</b><span>Um momento só seu.</span></div></li></ul>
+  
+</section>
+
+<section>
+  <div class="card aval">
+    <div class="rot">Avaliações</div>
+    <div class="grande" style="margin-top:12px">4,8</div>
+    <div class="estrelas"><svg
+  class="estrela cheia" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" />
+</svg><svg
+  class="estrela cheia" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" />
+</svg><svg
+  class="estrela cheia" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" />
+</svg><svg
+  class="estrela cheia" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" />
+</svg><svg
+  class="estrela cheia" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" />
+</svg></div>
+    <p>27 clientes avaliaram no Google</p>
+  </div>
+</section>
+
+<section id="horarios"><div class="rot">Horários</div><h2>Quando atendemos</h2><table class="horas"><tr><td>Segunda</td><td>Fechado</td></tr><tr><td>Terça</td><td>08:00 – 19:00</td></tr><tr><td>Quarta</td><td>08:00 – 19:00</td></tr><tr><td>Quinta</td><td>08:00 – 19:00</td></tr><tr><td>Sexta</td><td>08:00 – 19:00</td></tr><tr><td>Sábado</td><td>08:00 – 19:00</td></tr><tr><td>Domingo</td><td>Fechado</td></tr></table></section>
+
+<section class="contato" id="contato">
+  <div class="rot">Onde estamos</div>
+  <h2>Venha nos visitar</h2>
+  <div class="mapa"><div class="pino"><svg
+  class="ic" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" />
+  <circle cx="12" cy="10" r="3" />
+</svg></div></div>
+  <p><svg
+  class="ic" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" />
+  <circle cx="12" cy="10" r="3" />
+</svg><span>Greicy Cabeleireira - R. Profa. Maria do Carmo, 103 - Candeias, Jaboatão dos Guararapes - PE, 54430-200</span></p>
+  <p><svg
+  class="ic" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384" />
+</svg><span>(81) 99289-7766</span></p>
+</section>
+
+<div class="final">
+  <h2>Agendar horário</h2>
+  <p>Fale com a Greicy Cabeleireira pelo WhatsApp.</p>
+  <a class="btn" href="https://wa.me/5581992897766"><svg
+  class="ic" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719" />
+</svg> Chamar no WhatsApp</a>
+</div>
+
+<footer>© Greicy Cabeleireira · Jaboatão dos Guararapes</footer>
+<a class="zap" href="https://wa.me/5581992897766" aria-label="WhatsApp"><svg
+  class="ic" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719" />
+</svg></a>
+<script>if (location.hash === "#cap") document.body.classList.add("cap");</script>
+</body></html>
